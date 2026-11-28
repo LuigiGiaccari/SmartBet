@@ -93,6 +93,7 @@ SmartBet/
 │   ├── scrapers/
 │   │   ├── base.py           # Scraper interface, RawEvent, RawOdds
 │   │   ├── http.py           # shared client: rate limit, retries, headers
+│   │   ├── demo.py           # synthetic books for offline development
 │   │   ├── sisal.py
 │   │   ├── snai.py
 │   │   └── ...
@@ -108,9 +109,9 @@ SmartBet/
 │   │   ├── surebet.py        # arbitrage detection
 │   │   └── staking.py        # Kelly, surebet stakes
 │   ├── notify/telegram.py
-│   ├── scheduler.py
-│   └── cli.py                # `smartbet scrape sisal`, `smartbet run`
-├── app/dashboard.py          # Streamlit UI
+│   ├── pipeline.py           # run scrapers, store results, record runs
+│   ├── dashboard.py          # Streamlit UI
+│   └── cli.py                # `smartbet scrape sisal`, `smartbet dashboard`
 ├── docs/bookmakers/          # one recon note per bookmaker
 ├── tests/
 │   ├── fixtures/<book>/*.json  # saved real responses
@@ -319,6 +320,9 @@ books) only if the trial looks promising.
 
 ## 13. Immediate next steps
 
-1. [ ] Phase 0: scaffold project (pyproject, src layout, tests, config, DB).
+1. [x] Phase 0: scaffold project (pyproject, src layout, tests, config, DB),
+       plus analysis math (fair odds, EV, surebet, Kelly), team-name
+       normalization, demo scrapers and a first dashboard (Odds, Health,
+       Calculator).
 2. [ ] Phase 1: recon. Requires an **Italian IP** — run the recon script /
        DevTools from your PC and save the JSON responses; we write the parsers.
