@@ -22,7 +22,7 @@ home PC.
   | `OU_2.5` (also 1.5, 3.5) | Under/Over | `UNDER`, `OVER` |
   | `BTTS` | Goal/NoGoal (GG/NG) | `YES`, `NO` |
   | `DC` (later) | Doppia chance | `1X`, `12`, `X2` |
-- **Bookmakers (Italian, ADM-licensed):** start with 2–3, grow to ~8.
+- **Bookmakers (Italian, ADM-licensed):** trial with the 2 easiest to scrape, grow to ~8 later.
   Candidates: Sisal, Snai, Eurobet, Goldbet, Lottomatica, Planetwin365,
   Betflag, William Hill IT, bet365 IT (hardest; leave for last).
 - **Reference ("sharp") odds:** Pinnacle public odds and/or Betfair Exchange.
@@ -276,18 +276,49 @@ Afterwards: ~1–3 h/week of maintenance when sites change.
 
 ---
 
-## 11. Open decisions (to confirm before/while starting)
+## 11. Decisions
 
-1. Which bookmakers do you actually have accounts with? → scrape those first.
-2. Where will it run: your PC (Windows/macOS/Linux?) or a Raspberry Pi?
-3. Telegram alerts: yes/no?
-4. Default thresholds: `MIN_EV = 2%`, bankroll, Kelly fraction ¼.
-5. Competitions list for v1.
+| Topic | Decision |
+|---|---|
+| Purpose | **Trial** to check that the idea works; no real betting yet |
+| Bookmaker accounts | None. Not needed: odds pages are public. Pick bookmakers by **ease of scraping**, not by account |
+| Interface | Web app only (Streamlit). No Telegram alerts for now |
+| Refresh | Manual "Refresh" button in the dashboard (+ optional auto-refresh every few min); no background scheduler for the trial |
+| Bet tracker | Skipped for the trial. Instead, log opportunities so we can later check if they were "real" (did the price beat the closing line?) |
+| Thresholds | `MIN_EV = 2%`, ¼ Kelly on a notional €1000 bankroll (display only) |
+| Competitions | Serie A + Premier League for the trial (well covered everywhere) |
 
 ---
 
-## 12. Immediate next steps
+## 12. Trial scope (what "it works" means)
+
+Reduced version of the phases above:
+
+| Step | Phases | Effort |
+|---|---|---|
+| Setup | 0 | 0.5–1 d |
+| Recon of ~5 books, pick the **2 easiest** + reference | 1 | 2–3 d |
+| Core, 2 scrapers, reference scraper | 2, 3 | 4–6 d |
+| Matching (Serie A + PL only → small, manageable) | 4 | 2–3 d |
+| Analysis | 5 | 1–2 d |
+| Dashboard: Opportunities, Event view, Unmatched, Health | 6 | 2–3 d |
+| **Trial total** | | **~12–18 d part-time (≈ 3–4 weeks)** |
+
+Phases 7 (alerts/scheduler) and 9 (bet tracker) are deferred. Phase 8 (more
+books) only if the trial looks promising.
+
+**Success criteria for the trial**
+1. Odds from 2 Italian books + reference refreshed with one click, < 1 min.
+2. ≥ 95% of Serie A / PL events auto-matched across all three sources.
+3. Dashboard shows value bets / surebets with correct math (unit-tested).
+4. After ~2 weeks of observing: how many opportunities per day, typical EV,
+   how long they last, and how many survive until kickoff (closing line).
+   → This answers "is it worth building further?"
+
+---
+
+## 13. Immediate next steps
 
 1. [ ] Phase 0: scaffold project (pyproject, src layout, tests, config, DB).
-2. [ ] Phase 1: recon of first bookmaker together — you capture the DevTools
-       requests from an Italian IP and paste/save the JSON; we write the parser.
+2. [ ] Phase 1: recon. Requires an **Italian IP** — run the recon script /
+       DevTools from your PC and save the JSON responses; we write the parsers.
