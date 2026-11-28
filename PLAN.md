@@ -318,11 +318,20 @@ books) only if the trial looks promising.
 
 ---
 
-## 13. Immediate next steps
+## 13. Progress
 
-1. [x] Phase 0: scaffold project (pyproject, src layout, tests, config, DB),
-       plus analysis math (fair odds, EV, surebet, Kelly), team-name
-       normalization, demo scrapers and a first dashboard (Odds, Health,
-       Calculator).
-2. [ ] Phase 1: recon. Requires an **Italian IP** — run the recon script /
-       DevTools from your PC and save the JSON responses; we write the parsers.
+- [x] **Phase 0**: project skeleton, DB, scraper interface, polite HTTP client,
+      odds math (fair odds, EV, surebets, Kelly), demo scrapers, CLI.
+- [x] **Phase 4**: event matching (normalization, abbreviations, fuzzy scores,
+      kickoff window, learned aliases, ambiguity guard, manual linking).
+- [x] **Phase 5**: opportunity detection with lifecycle (open → gone, how long
+      it lasted, max edge), stale-odds and past-event filters, ⚠️ flag ≥ 15%.
+- [x] **Phase 6**: dashboard — Opportunities, Event view, Unmatched, Raw odds,
+      Scraper health, Calculator.
+- [x] **Phase 1 tooling**: `scripts/recon.py` records a bookmaker's JSON
+      traffic with a real browser.
+- [ ] **Phase 1**: run recon from an Italian connection for ~5 books + Pinnacle,
+      push `recon/<book>/`.
+- [ ] **Phase 2–3**: real scrapers for the 2 easiest books + reference, written
+      from the recon files (parsers tested on saved responses).
+- [ ] Trial: ~2 weeks of observation (success criteria in §12).

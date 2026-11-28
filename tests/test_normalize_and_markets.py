@@ -14,7 +14,7 @@ from smartbet.matching.normalize import normalize_team_name
         ("Atlético Madrid", "atletico madrid"),
         ("Tottenham Hotspur", "tottenham"),
         ("Hellas Verona FC", "hellas verona"),
-        ("Man Utd", "man utd"),
+        ("Man Utd", "manchester united"),
         ("AC", "ac"),  # never empty
     ],
 )

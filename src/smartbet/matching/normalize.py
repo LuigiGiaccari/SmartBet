@@ -3,6 +3,7 @@
 "FC Internazionale Milano" -> "internazionale milano"
 "A.C. Milan"               -> "milan"
 "Atlético Madrid"          -> "atletico madrid"
+"Man Utd"                  -> "manchester united"
 """
 
 from __future__ import annotations
@@ -20,6 +21,9 @@ NOISE_TOKENS = frozenset(
     }
 )  # fmt: skip
 
+# Common abbreviations, expanded so "Man Utd" == "Manchester United".
+ABBREVIATIONS = {"utd": "united", "man": "manchester", "st": "saint", "atl": "atletico"}
+
 _NON_ALNUM = re.compile(r"[^a-z0-9]+")
 
 
@@ -31,6 +35,7 @@ def strip_accents(text: str) -> str:
 def normalize_team_name(name: str) -> str:
     # Drop dots first so "A.C." becomes "ac" (a noise token) instead of "a c".
     cleaned = _NON_ALNUM.sub(" ", strip_accents(name).lower().replace(".", "")).split()
+    cleaned = [ABBREVIATIONS.get(t, t) for t in cleaned]
     kept = [t for t in cleaned if t not in NOISE_TOKENS]
     # Never return an empty name (e.g. a team literally called "AC").
     return " ".join(kept or cleaned)

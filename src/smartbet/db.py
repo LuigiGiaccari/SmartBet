@@ -83,13 +83,17 @@ CREATE TABLE IF NOT EXISTS odds_history (
     scraped_at   TEXT NOT NULL
 );
 
+-- One row per distinct opportunity (e.g. "value bet on 1 at book_a for event 7").
+-- detected_at/last_seen show how long it lasted; status turns 'gone' when it disappears.
 CREATE TABLE IF NOT EXISTS opportunity (
     id           INTEGER PRIMARY KEY,
+    opp_key      TEXT NOT NULL UNIQUE,
     type         TEXT NOT NULL CHECK (type IN ('value', 'surebet')),
     event_id     INTEGER NOT NULL REFERENCES event(id) ON DELETE CASCADE,
     market       TEXT NOT NULL,
     details_json TEXT NOT NULL,
-    edge_pct     REAL NOT NULL,
+    edge         REAL NOT NULL,           -- EV (value) or guaranteed profit (surebet)
+    max_edge     REAL NOT NULL,
     detected_at  TEXT NOT NULL,
     last_seen    TEXT NOT NULL,
     status       TEXT NOT NULL DEFAULT 'open' CHECK (status IN ('open', 'gone'))
@@ -109,6 +113,8 @@ CREATE TABLE IF NOT EXISTS scraper_run (
 CREATE INDEX IF NOT EXISTS ix_raw_event_event ON raw_event(event_id);
 CREATE INDEX IF NOT EXISTS ix_history_lookup ON odds_history(raw_event_id, market, selection);
 CREATE INDEX IF NOT EXISTS ix_run_bookmaker ON scraper_run(bookmaker_id, started_at);
+CREATE INDEX IF NOT EXISTS ix_event_kickoff ON event(kickoff_utc);
+CREATE INDEX IF NOT EXISTS ix_opportunity_status ON opportunity(status, event_id);
 """
 
 
@@ -128,7 +134,16 @@ def connect(path: str | Path) -> sqlite3.Connection:
     return conn
 
 
+def _columns(conn: sqlite3.Connection, table: str) -> set[str]:
+    return {r["name"] for r in conn.execute(f"PRAGMA table_info({table})")}
+
+
 def init_db(conn: sqlite3.Connection) -> None:
+    # Phase 0 databases had an older opportunity table. It only holds derived
+    # data (recomputed on every refresh), so it is safe to recreate.
+    cols = _columns(conn, "opportunity")
+    if cols and "opp_key" not in cols:
+        conn.execute("DROP TABLE opportunity")
     conn.executescript(SCHEMA)
     conn.commit()
 
@@ -258,4 +273,69 @@ def recent_runs(conn: sqlite3.Connection, limit: int = 50) -> list[sqlite3.Row]:
         ORDER BY s.id DESC LIMIT ?
         """,
         (limit,),
+    ).fetchall()
+
+
+# ------------------------------------------------------------ dashboard reads
+_EVENT_COLUMNS = """
+    e.id AS event_id, e.kickoff_utc AS kickoff, c.canonical_name AS competition,
+    th.canonical_name AS home, ta.canonical_name AS away
+"""
+_EVENT_JOINS = """
+    JOIN team th ON th.id = e.home_team_id
+    JOIN team ta ON ta.id = e.away_team_id
+    LEFT JOIN competition c ON c.id = e.competition_id
+"""
+
+
+def opportunities(conn: sqlite3.Connection, status: str = "open") -> list[sqlite3.Row]:
+    return conn.execute(
+        f"""
+        SELECT o.id, o.type, o.market, o.details_json, o.edge, o.max_edge,
+               o.detected_at, o.last_seen, o.status, {_EVENT_COLUMNS}
+        FROM opportunity o JOIN event e ON e.id = o.event_id {_EVENT_JOINS}
+        WHERE o.status = ?
+        ORDER BY o.edge DESC
+        """,
+        (status,),
+    ).fetchall()
+
+
+def upcoming_events(conn: sqlite3.Connection, now: str | None = None) -> list[sqlite3.Row]:
+    return conn.execute(
+        f"""
+        SELECT {_EVENT_COLUMNS},
+               (SELECT COUNT(*) FROM raw_event r WHERE r.event_id = e.id) AS n_books
+        FROM event e {_EVENT_JOINS}
+        WHERE e.kickoff_utc > ?
+        ORDER BY e.kickoff_utc, home
+        """,
+        (now or utcnow(),),
+    ).fetchall()
+
+
+def event_odds(conn: sqlite3.Connection, event_id: int) -> list[sqlite3.Row]:
+    return conn.execute(
+        """
+        SELECT b.name AS bookmaker, b.is_reference, o.market, o.selection, o.price,
+               o.scraped_at
+        FROM odds o
+        JOIN raw_event r ON r.id = o.raw_event_id
+        JOIN bookmaker b ON b.id = r.bookmaker_id
+        WHERE r.event_id = ?
+        """,
+        (event_id,),
+    ).fetchall()
+
+
+def unmatched_raw_events(conn: sqlite3.Connection, now: str | None = None) -> list[sqlite3.Row]:
+    return conn.execute(
+        """
+        SELECT r.id, b.name AS bookmaker, r.competition_raw AS competition,
+               r.home_raw AS home, r.away_raw AS away, r.kickoff_utc AS kickoff
+        FROM raw_event r JOIN bookmaker b ON b.id = r.bookmaker_id
+        WHERE r.event_id IS NULL AND r.kickoff_utc > ?
+        ORDER BY r.kickoff_utc
+        """,
+        (now or utcnow(),),
     ).fetchall()

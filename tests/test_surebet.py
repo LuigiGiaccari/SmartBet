@@ -24,6 +24,13 @@ def test_no_surebet_when_market_efficient_or_incomplete():
     assert find_surebet({"a": {"1": 5.0, "2": 5.0}}, ["1", "X", "2"]) is None
 
 
+def test_single_book_negative_margin_is_not_a_surebet():
+    # 1/2.1 + 1/2.1 < 1, but both legs on one book means bad data, not arbitrage
+    assert find_surebet({"a": {"OVER": 2.1, "UNDER": 2.1}}, ["OVER", "UNDER"]) is None
+    offers = {"a": {"OVER": 2.1, "UNDER": 2.1}, "b": {"OVER": 1.9, "UNDER": 1.9}}
+    assert find_surebet(offers, ["OVER", "UNDER"]) is None
+
+
 def test_stakes_equalize_returns():
     prices = {"1": 2.5, "X": 3.6, "2": 3.4}
     stakes = surebet_stakes(prices, 100)

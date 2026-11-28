@@ -7,7 +7,9 @@ They produce realistic-looking odds for a fixed list of fixtures:
   noise, and *different team-name spellings* so the matcher has work to do.
 
 Prices change every 5 minutes (seeded by time bucket), so pressing Refresh
-shows movement. Never used for real decisions.
+shows movement. Kickoffs are fixed per day, always 1-3 days ahead.
+``demo_book_b`` also lists a match the sharp book doesn't have, which ends up
+on the dashboard's *Unmatched* page. Never used for real decisions.
 """
 
 from __future__ import annotations
@@ -19,16 +21,23 @@ from typing import Any, ClassVar
 from smartbet.markets import parse_market_key
 from smartbet.scrapers.base import RawEventOdds, RawOdds, Scraper, register
 
-# competition, home, away, hours from now, (p1, pX, p2), p_over_2.5, p_btts
-FIXTURES: list[tuple[str, str, str, int, tuple[float, float, float], float, float]] = [
-    ("Serie A", "Inter", "Milan", 26, (0.48, 0.26, 0.26), 0.55, 0.56),
-    ("Serie A", "Juventus", "Napoli", 28, (0.40, 0.30, 0.30), 0.45, 0.50),
-    ("Serie A", "Roma", "Lazio", 50, (0.38, 0.30, 0.32), 0.48, 0.52),
-    ("Serie A", "Atalanta", "Fiorentina", 52, (0.55, 0.24, 0.21), 0.60, 0.58),
-    ("Premier League", "Arsenal", "Chelsea", 27, (0.50, 0.25, 0.25), 0.58, 0.55),
-    ("Premier League", "Manchester United", "Tottenham", 29, (0.42, 0.26, 0.32), 0.62, 0.60),
-    ("Premier League", "Liverpool", "Manchester City", 51, (0.40, 0.25, 0.35), 0.65, 0.62),
+Fixture = tuple[str, str, str, int, tuple[float, float, float], float, float]
+
+# competition, home, away, hours after today's midnight UTC, (p1, pX, p2), p_over_2.5, p_btts
+FIXTURES: list[Fixture] = [
+    ("Serie A", "Inter", "Milan", 43, (0.48, 0.26, 0.26), 0.55, 0.56),
+    ("Serie A", "Juventus", "Napoli", 45, (0.40, 0.30, 0.30), 0.45, 0.50),
+    ("Serie A", "Roma", "Lazio", 67, (0.38, 0.30, 0.32), 0.48, 0.52),
+    ("Serie A", "Atalanta", "Fiorentina", 69, (0.55, 0.24, 0.21), 0.60, 0.58),
+    ("Premier League", "Arsenal", "Chelsea", 44, (0.50, 0.25, 0.25), 0.58, 0.55),
+    ("Premier League", "Manchester United", "Tottenham", 46, (0.42, 0.26, 0.32), 0.62, 0.60),
+    ("Premier League", "Liverpool", "Manchester City", 68, (0.40, 0.25, 0.35), 0.65, 0.62),
 ]
+
+# Matches listed by only one bookmaker.
+EXTRA_FIXTURES: dict[str, list[Fixture]] = {
+    "demo_book_b": [("Serie A", "Como", "Parma", 66, (0.45, 0.28, 0.27), 0.50, 0.50)],
+}
 
 ALIASES: dict[str, dict[str, str]] = {
     "demo_book_a": {
@@ -59,16 +68,22 @@ class _DemoScraper(Scraper):
         """Build a payload shaped like a typical bookmaker JSON API response."""
         bucket = int(now.timestamp() // 300)
         rng = random.Random(f"{self.name}:{bucket}")
-        base = now.replace(minute=0, second=0, microsecond=0)
+        base = now.replace(hour=0, minute=0, second=0, microsecond=0)
         names = ALIASES.get(self.name, {})
 
-        def price(p: float, p_total: float = 1.0) -> float:
-            fair = 1 / p * p_total
-            quoted = fair / (1 + self.margin) * (1 + rng.gauss(0, self.noise))
-            return max(1.01, round(quoted, 2))
+        def prices(sels: tuple[str, ...], probs: tuple[float, ...]) -> dict[str, float]:
+            # Noise goes into the probabilities, then the book's margin is applied
+            # exactly, so no single book ever has a negative margin.
+            noisy = [p * (1 + rng.gauss(0, self.noise)) for p in probs]
+            total = sum(noisy)
+            return {
+                s: max(1.01, round(1 / (q / total * (1 + self.margin)), 2))
+                for s, q in zip(sels, noisy, strict=True)
+            }
 
         events = []
-        for i, (comp, home, away, hours, p1x2, p_over, p_btts) in enumerate(FIXTURES):
+        fixtures = FIXTURES + EXTRA_FIXTURES.get(self.name, [])
+        for i, (comp, home, away, hours, p1x2, p_over, p_btts) in enumerate(fixtures):
             events.append(
                 {
                     "id": f"{self.name}-{i}",
@@ -77,9 +92,9 @@ class _DemoScraper(Scraper):
                     "away": names.get(away, away),
                     "start": (base + timedelta(hours=hours)).isoformat(),
                     "markets": {
-                        "1X2": dict(zip(("1", "X", "2"), map(price, p1x2), strict=True)),
-                        "OU_2.5": {"UNDER": price(1 - p_over), "OVER": price(p_over)},
-                        "BTTS": {"YES": price(p_btts), "NO": price(1 - p_btts)},
+                        "1X2": prices(("1", "X", "2"), p1x2),
+                        "OU_2.5": prices(("UNDER", "OVER"), (1 - p_over, p_over)),
+                        "BTTS": prices(("YES", "NO"), (p_btts, 1 - p_btts)),
                     },
                 }
             )
@@ -118,11 +133,11 @@ class DemoSharp(_DemoScraper):
 class DemoBookA(_DemoScraper):
     name = "demo_book_a"
     margin = 0.06
-    noise = 0.035
+    noise = 0.05
 
 
 @register
 class DemoBookB(_DemoScraper):
     name = "demo_book_b"
     margin = 0.07
-    noise = 0.04
+    noise = 0.06

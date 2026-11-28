@@ -1,4 +1,4 @@
-"""Run scrapers and store their results, recording each run for health checks."""
+"""Refresh = run scrapers -> match events across books -> detect opportunities."""
 
 from __future__ import annotations
 
@@ -9,6 +9,8 @@ from dataclasses import dataclass
 
 from smartbet import db
 from smartbet.config import Settings
+from smartbet.matching.matcher import MatchStats, match_all
+from smartbet.opportunities import DetectStats, detect
 from smartbet.scrapers import get_scraper
 
 
@@ -44,3 +46,19 @@ async def run_scrapers(
 ) -> list[RunResult]:
     """Run scrapers concurrently (each bookmaker is a different site)."""
     return list(await asyncio.gather(*(run_scraper(conn, n, settings) for n in names)))
+
+
+@dataclass(frozen=True)
+class RefreshResult:
+    runs: list[RunResult]
+    matching: MatchStats
+    detection: DetectStats
+
+
+async def refresh(
+    conn: sqlite3.Connection, names: Iterable[str], settings: Settings | None = None
+) -> RefreshResult:
+    runs = await run_scrapers(conn, names, settings)
+    matching = match_all(conn)
+    detection = detect(conn, settings)
+    return RefreshResult(runs, matching, detection)

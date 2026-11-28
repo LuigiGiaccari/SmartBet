@@ -39,11 +39,17 @@ def find_surebet(
     selections: Sequence[str],
     min_profit: float = 0.0,
 ) -> Surebet | None:
-    """Return a surebet if the best prices for ALL selections beat the market."""
+    """Return a surebet if the best prices for ALL selections beat the market.
+
+    Legs must come from at least two bookmakers: a single book with a negative
+    margin is not a real opportunity but almost always a parsing error.
+    """
     best = best_prices(offers)
     if any(s not in best for s in selections):
         return None
     legs = {s: best[s] for s in selections}
+    if len({leg.bookmaker for leg in legs.values()}) < 2:
+        return None
     inv = sum(1 / leg.price for leg in legs.values())
     sb = Surebet(legs, inv)
     return sb if inv < 1 and sb.profit_pct > min_profit else None
