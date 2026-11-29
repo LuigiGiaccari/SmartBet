@@ -1,0 +1,493 @@
+[
+  {
+    "file": null,
+    "url": "https://edge.adobedc.net/ee/v1/interact?configId=10ad9fde-b962-4967-9f55-6de7defac550&requestId=2a67084e-6783-4d64-b55f-1788bdca0353",
+    "method": "POST",
+    "status": 200,
+    "bytes": 6459,
+    "odds_like_numbers": 1,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/it/quote/scommesse-calcio/serie-a/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "content-type": "text/plain; charset=UTF-8",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "it-IT"
+    },
+    "post_data": "{\"events\":[{\"xdm\":{\"eventType\":\"decisioning.propositionFetch\",\"web\":{\"webPageDetails\":{\"URL\":\"https://www.eurobet.it/it/quote/scommesse-calcio/serie-a/\"},\"webReferrer\":{\"URL\":\"\"}},\"device\":{\"screenHeight\":720,\"screenWidth\":1280,\"screenOrientation\":\"landscape\"},\"environment\":{\"type\":\"browser\",\"browserDetails\":{\"viewportWidth\":1280,\"viewportHeight\":720}},\"placeContext\":{\"localTimezoneOffset\":-60,\"localTime\":\"2026-11-29T19:38:27.336+01:00\"},\"timestamp\":\"2026-11-29T18:38:27.336Z\",\"implementationDetails\":{\"name\":\"https://ns.adobe.com/experience/alloy/reactor\",\"version\":\"2.27.0+2.30.1\",\"environment\":\"browser\"},\"identityMap\":{},\"_eurobet\":{\"web\":{\"webPageDetails\":{\"siteSection2\":\"Unclassified\",\"countryLanguage\":\"IT-IT\"}},\"login\":{\"loginStatus\":null},\"session\":{\"sessionID\":\"notlogged\"},\"userProfile\":{}},\"marketing\":{\"trackingCode\":\"none\"},\"_experience\":{\"analytics\":{\"customDimensions\":{\"eVars\":{\"eVar45\":\"none\",\"eVar123\":\"https://www.eurobet.it/it/quote/scommesse-calcio/serie-a/\"}}}},\"application\":{}},\"query\":{\"personalization\":{\"schemas\":[\"https://ns.adobe.com/personalization/default-content-item\",\"https://ns.adobe.com/personalization/html-content-item\",\"https://ns.adobe.com/personalization/json-content-item\",\"https://ns.adobe.com/personalization/redirect-item\",\"https://ns.adobe.com/personalization/ruleset-item\",\"https://ns.adobe.com/personalization/message/in-app\",\"https://ns.adobe.com/personalization/message/content-card\",\"https://ns.adobe.com/personalization/dom-action\"],\"decisionScopes\":[\"__view__\"],\"surfaces\":[\"web://www.eurobet.it/it/quote/scommesse-calcio/serie-a\"]}},\"data\":{\"__adobe\":{\"target\":{\"aff\":\"none\",\"profile.lastwklogin\":202648,\"profile.lastLogin\":null,\"login\":\"\",\"lastlogin\":null,\"solarday\":29,\"timestamp\":1795977507,\"modaletrue\":null}}}}],\"meta\":{\"target\":{\"migration\":true},\"state\":{\"domain\":\"eurobet.it\",\"cookiesEnabled\":true}},\"query\":{\"identity\":{\"fetch\":[\"ECID\"]}}}",
+    "note": "third-party, not kept"
+  },
+  {
+    "file": "002.json",
+    "url": "https://www.eurobet.it/detail-service/sport-schedule/services/meeting/calcio/it-serie-a?prematch=1&live=0",
+    "method": "GET",
+    "status": 200,
+    "bytes": 88643,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/it/quote/scommesse-calcio/serie-a/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": null,
+    "url": "https://edge.adobedc.net/ee/irl1/v1/interact?configId=10ad9fde-b962-4967-9f55-6de7defac550&requestId=8782963d-37cf-4f7c-8606-302ef7155a2e",
+    "method": "POST",
+    "status": 200,
+    "bytes": 911,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/it/quote/scommesse-calcio/serie-a/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "content-type": "text/plain; charset=UTF-8",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "it-IT"
+    },
+    "post_data": "{\"events\":[{\"xdm\":{\"eventType\":\"web.webpagedetails.pageViews\",\"_experience\":{\"decisioning\":{\"propositions\":[{\"id\":\"AT:eyJhY3Rpdml0eUlkIjoiMTI0MTgyOCIsImV4cGVyaWVuY2VJZCI6IjAifQ==\",\"scope\":\"__view__\",\"scopeDetails\":{\"decisionProvider\":\"TGT\",\"activity\":{\"id\":\"1241828\"},\"experience\":{\"id\":\"0\"},\"strategies\":[{\"step\":\"entry\",\"trafficType\":\"0\"},{\"step\":\"display\",\"trafficType\":\"0\"}],\"characteristics\":{\"eventToken\":\"TANVNi6jexBbra24tghHunZJRFNRMCdc84hKiEgfaartyf8vZbHfLICMmcVo4KgxAuU472AcVveue2U2JrlQ8g==\"},\"correlationID\":\"1241828:0:0\"}},{\"id\":\"AT:eyJhY3Rpdml0eUlkIjoiMTM1ODUwIiwiZXhwZXJpZW5jZUlkIjoiMCJ9\",\"scope\":\"__view__\",\"scopeDetails\":{\"decisionProvider\":\"TGT\",\"activity\":{\"id\":\"135850\"},\"experience\":{\"id\":\"0\"},\"strategies\":[{\"step\":\"entry\",\"trafficType\":\"0\"},{\"step\":\"display\",\"trafficType\":\"0\"}],\"characteristics\":{\"eventToken\":\"mXv/czTVr+sz96FTmLYXR53BNhkKdJh9FdggP2851yfZ9ODJEg5+xiJvnW45OpL4/aczykolnb4dUCw19kHL+w==\"},\"correlationID\":\"135850:0:0\"}}],\"propositionEventType\":{\"display\":1}},\"analytics\":{\"customDimensions\":{\"eVars\":{\"eVar45\":\"none\",\"eVar123\":\"https://www.eurobet.it/it/quote/scommesse-calcio/serie-a/#!/\"}}}},\"web\":{\"webPageDetails\":{\"URL\":\"https://www.eurobet.it/it/quote/scommesse-calcio/serie-a/#!/\",\"name\":\":quote:serie-a\"},\"webReferrer\":{\"URL\":\"\"}},\"device\":{\"screenHeight\":720,\"screenWidth\":1280,\"screenOrientation\":\"landscape\"},\"environment\":{\"type\":\"browser\",\"browserDetails\":{\"viewportWidth\":1265,\"viewportHeight\":720}},\"placeContext\":{\"localTimezoneOffset\":-60,\"localTime\":\"2026-11-29T19:38:28.442+01:00\"},\"timestamp\":\"2026-11-29T18:38:28.442Z\",\"implementationDetails\":{\"name\":\"https://ns.adobe.com/experience/alloy/reactor\",\"version\":\"2.27.0+2.30.1\",\"environment\":\"browser\"},\"identityMap\":{},\"_eurobet\":{\"web\":{\"webPageDetails\":{\"site\":\"web\",\"siteSection2\":\"pagine-seo\",\"countryLanguage\":\"IT-IT\"}},\"login\":{\"loginStatus\":null},\"session\":{\"sessionID\":\"notlogged\"},\"userProfile\":{}},\"marketing\":{\"trackingCode\":\"none\"},\"application\":{\"version\":\"web\"}}}],\"meta\":{\"target\":{\"migration\":true},\"state\":{\"domain\":\"eurobet.it\",\"cookiesEnabled\":true,\"entries\":[{\"key\":\"mbox\",\"value\":\"session#24352925801716291584000302188436915681-qAzcRV#1795979367\"},{\"key\":\"kndctr_45F10C3A53DAEC9F0A490D4D_AdobeOrg_identity\",\"value\":\"CiYyNDM1MjkyNTgwMTcxNjI5MTU4NDAwMDMwMjE4ODQzNjkxNTY4MVITCIXl58SiNBABGAEqBElSTDEwAPABheXnxKI0\"},{\"key\":\"kndctr_45F10C3A53DAEC9F0A490D4D_AdobeOrg_cluster\",\"value\":\"irl1\"}]}},\"query\":{\"identity\":{\"fetch\":[\"ECID\"]}}}",
+    "note": "third-party, not kept"
+  },
+  {
+    "file": null,
+    "url": "https://edge.eu1.fullstory.com/s/settings/o-4E1B-eu1/v1/web",
+    "method": "GET",
+    "status": 200,
+    "bytes": 17651,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null,
+    "note": "third-party, not kept"
+  },
+  {
+    "file": null,
+    "url": "https://rs.eu1.fullstory.com/rec/page",
+    "method": "POST",
+    "status": 200,
+    "bytes": 1564,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "content-type": "text/plain",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "it-IT"
+    },
+    "post_data": "{\"OrgId\":\"o-4E1B-eu1\",\"UserId\":\"\",\"SessionId\":\"3185eba0-0a80-4627-8a58-90702592a827\",\"PageId\":\"d063069b-a883-4b32-94bf-c3d7842f1dfa\",\"Url\":\"https://www.eurobet.it/it/quote/scommesse-calcio/serie-a/#!/\",\"Base\":\"https://www.eurobet.it/it/quote/scommesse-calcio/serie-a/#--blocked--\",\"Width\":1265,\"Height\":720,\"ScreenWidth\":1280,\"ScreenHeight\":720,\"SnippetVersion\":\"2.0.0\",\"Referrer\":\"\",\"Preroll\":2256,\"Doctype\":\"<!DOCTYPE html>\",\"CompiledVersion\":\"bec3a5f194decc5713a6530f263bf4b5b7667b44\",\"CompiledTimestamp\":1794940865,\"TabId\":\"d5c55826f8931\",\"SessionKeyHash\":\"\",\"PageKeyHash\":\"\"}",
+    "note": "third-party, not kept"
+  },
+  {
+    "file": null,
+    "url": "https://edge.adobedc.net/ee/irl1/v1/interact?configId=10ad9fde-b962-4967-9f55-6de7defac550&requestId=9725fcc0-8681-4731-9077-779aacf4ae32",
+    "method": "POST",
+    "status": 200,
+    "bytes": 6314,
+    "odds_like_numbers": 1,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/it/quote/scommesse-calcio/juventus-como/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "content-type": "text/plain; charset=UTF-8",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "it-IT"
+    },
+    "post_data": "{\"events\":[{\"xdm\":{\"eventType\":\"decisioning.propositionFetch\",\"web\":{\"webPageDetails\":{\"URL\":\"https://www.eurobet.it/it/quote/scommesse-calcio/juventus-como/#!/\",\"name\":\":quote:juventus-como\"},\"webReferrer\":{\"URL\":\"\"}},\"device\":{\"screenHeight\":720,\"screenWidth\":1280,\"screenOrientation\":\"landscape\"},\"environment\":{\"type\":\"browser\",\"browserDetails\":{\"viewportWidth\":1265,\"viewportHeight\":720}},\"placeContext\":{\"localTimezoneOffset\":-60,\"localTime\":\"2026-11-29T19:38:41.427+01:00\"},\"timestamp\":\"2026-11-29T18:38:41.427Z\",\"implementationDetails\":{\"name\":\"https://ns.adobe.com/experience/alloy/reactor\",\"version\":\"2.27.0+2.30.1\",\"environment\":\"browser\"},\"identityMap\":{},\"_eurobet\":{\"web\":{\"webPageDetails\":{\"site\":\"web\",\"siteSection2\":\"pagine-seo\",\"countryLanguage\":\"IT-IT\"}},\"login\":{\"loginStatus\":\"not loggedIn\"},\"session\":{\"sessionID\":\"notlogged\"},\"userProfile\":{}},\"marketing\":{\"trackingCode\":\"none\"},\"_experience\":{\"analytics\":{\"customDimensions\":{\"eVars\":{\"eVar45\":\"none\",\"eVar123\":\"https://www.eurobet.it/it/quote/scommesse-calcio/juventus-como/#!/\"}}}},\"application\":{\"version\":\"web\"}},\"query\":{\"personalization\":{\"schemas\":[\"https://ns.adobe.com/personalization/default-content-item\",\"https://ns.adobe.com/personalization/html-content-item\",\"https://ns.adobe.com/personalization/json-content-item\",\"https://ns.adobe.com/personalization/redirect-item\",\"https://ns.adobe.com/personalization/ruleset-item\",\"https://ns.adobe.com/personalization/message/in-app\",\"https://ns.adobe.com/personalization/message/content-card\",\"https://ns.adobe.com/personalization/dom-action\"],\"decisionScopes\":[\"__view__\"],\"surfaces\":[\"web://www.eurobet.it/it/quote/scommesse-calcio/juventus-como\"]}},\"data\":{\"__adobe\":{\"target\":{\"aff\":\"none\",\"profile.vipstatus\":\"\",\"profile.lastwklogin\":202648,\"profile.lastLogin\":\"-\",\"profile.daysincelastLogin\":\"null\",\"login\":\"\",\"lastlogin\":null,\"solarday\":29,\"timestamp\":1795977521,\"modaletrue\":null,\"vipstatus\":\"\"}}}}],\"meta\":{\"target\":{\"migration\":true},\"state\":{\"domain\":\"eurobet.it\",\"cookiesEnabled\":true,\"entries\":[{\"key\":\"kndctr_45F10C3A53DAEC9F0A490D4D_AdobeOrg_identity\",\"value\":\"CiYyNDM1MjkyNTgwMTcxNjI5MTU4NDAwMDMwMjE4ODQzNjkxNTY4MVITCIXl58SiNBABGAEqBElSTDEwAPABheXnxKI0\"},{\"key\":\"kndctr_45F10C3A53DAEC9F0A490D4D_AdobeOrg_cluster\",\"value\":\"irl1\"},{\"key\":\"mbox\",\"value\":\"session#24352925801716291584000302188436915681-qAzcRV#1795979368\"}]}},\"query\":{\"identity\":{\"fetch\":[\"ECID\"]}}}",
+    "note": "third-party, not kept"
+  },
+  {
+    "file": "007.json",
+    "url": "https://widgets.sir.sportradar.com/829c2ce5c7eb1c2ed2354d95c3ae3381/licensing",
+    "method": "GET",
+    "status": 200,
+    "bytes": 6936,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "008.json",
+    "url": "https://widgets.sir.sportradar.com/translations/it.json?v=1795773754882&h=77da35d76791b2b9715ea4d839596af0",
+    "method": "GET",
+    "status": 200,
+    "bytes": 240700,
+    "odds_like_numbers": 12,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": null,
+    "url": "https://edge.adobedc.net/ee/irl1/v1/interact?configId=10ad9fde-b962-4967-9f55-6de7defac550&requestId=2a3bb592-ee47-4fe9-aafd-9d49b5ce99c6",
+    "method": "POST",
+    "status": 200,
+    "bytes": 911,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/it/quote/scommesse-calcio/juventus-como/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "content-type": "text/plain; charset=UTF-8",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "it-IT"
+    },
+    "post_data": "{\"events\":[{\"xdm\":{\"eventType\":\"web.webpagedetails.pageViews\",\"_experience\":{\"decisioning\":{\"propositions\":[{\"id\":\"AT:eyJhY3Rpdml0eUlkIjoiMTI0MTgyOCIsImV4cGVyaWVuY2VJZCI6IjAifQ==\",\"scope\":\"__view__\",\"scopeDetails\":{\"decisionProvider\":\"TGT\",\"activity\":{\"id\":\"1241828\"},\"experience\":{\"id\":\"0\"},\"strategies\":[{\"step\":\"entry\",\"trafficType\":\"0\"},{\"step\":\"display\",\"trafficType\":\"0\"}],\"characteristics\":{\"eventToken\":\"TANVNi6jexBbra24tghHunZJRFNRMCdc84hKiEgfaartyf8vZbHfLICMmcVo4KgxAuU472AcVveue2U2JrlQ8g==\"},\"correlationID\":\"1241828:0:0\"}},{\"id\":\"AT:eyJhY3Rpdml0eUlkIjoiMTM1ODUwIiwiZXhwZXJpZW5jZUlkIjoiMCJ9\",\"scope\":\"__view__\",\"scopeDetails\":{\"decisionProvider\":\"TGT\",\"activity\":{\"id\":\"135850\"},\"experience\":{\"id\":\"0\"},\"strategies\":[{\"step\":\"entry\",\"trafficType\":\"0\"},{\"step\":\"display\",\"trafficType\":\"0\"}],\"characteristics\":{\"eventToken\":\"mXv/czTVr+sz96FTmLYXR53BNhkKdJh9FdggP2851yfZ9ODJEg5+xiJvnW45OpL4/aczykolnb4dUCw19kHL+w==\"},\"correlationID\":\"135850:0:0\"}}],\"propositionEventType\":{\"display\":1}},\"analytics\":{\"customDimensions\":{\"eVars\":{\"eVar45\":\"none\",\"eVar123\":\"https://www.eurobet.it/it/quote/scommesse-calcio/juventus-como/#!/\"}}}},\"web\":{\"webPageDetails\":{\"URL\":\"https://www.eurobet.it/it/quote/scommesse-calcio/juventus-como/#!/\",\"name\":\":quote:juventus-como\"},\"webReferrer\":{\"URL\":\"\"}},\"device\":{\"screenHeight\":720,\"screenWidth\":1280,\"screenOrientation\":\"landscape\"},\"environment\":{\"type\":\"browser\",\"browserDetails\":{\"viewportWidth\":1265,\"viewportHeight\":720}},\"placeContext\":{\"localTimezoneOffset\":-60,\"localTime\":\"2026-11-29T19:38:41.541+01:00\"},\"timestamp\":\"2026-11-29T18:38:41.541Z\",\"implementationDetails\":{\"name\":\"https://ns.adobe.com/experience/alloy/reactor\",\"version\":\"2.27.0+2.30.1\",\"environment\":\"browser\"},\"identityMap\":{},\"_eurobet\":{\"web\":{\"webPageDetails\":{\"site\":\"web\",\"siteSection2\":\"pagine-seo\",\"countryLanguage\":\"IT-IT\"}},\"login\":{\"loginStatus\":\"not loggedIn\"},\"session\":{\"sessionID\":\"notlogged\"},\"userProfile\":{}},\"marketing\":{\"trackingCode\":\"none\"},\"application\":{\"version\":\"web\"}}}],\"meta\":{\"target\":{\"migration\":true},\"state\":{\"domain\":\"eurobet.it\",\"cookiesEnabled\":true,\"entries\":[{\"key\":\"kndctr_45F10C3A53DAEC9F0A490D4D_AdobeOrg_identity\",\"value\":\"CiYyNDM1MjkyNTgwMTcxNjI5MTU4NDAwMDMwMjE4ODQzNjkxNTY4MVITCIXl58SiNBABGAEqBElSTDEwAPABheXnxKI0\"},{\"key\":\"kndctr_45F10C3A53DAEC9F0A490D4D_AdobeOrg_cluster\",\"value\":\"irl1\"},{\"key\":\"mbox\",\"value\":\"session#24352925801716291584000302188436915681-qAzcRV#1795979381\"}]}},\"query\":{\"identity\":{\"fetch\":[\"ECID\"]}}}",
+    "note": "third-party, not kept"
+  },
+  {
+    "file": "010.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/match_info/71945428?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 7140,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "011.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/stats_season_meta/140782?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 2471,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "012.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/match_timelinedelta/71945428?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 2440,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "013.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/livescore_statuscodes/?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 17818,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "014.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/stats_season_uniqueteamstats/140782?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 24131,
+    "odds_like_numbers": 189,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "015.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/stats_season_topgoals/140782?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 169396,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "016.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/stats_team_versusrecent/2704/2687?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 19065,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "017.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/match_timeline/71945428?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 2415,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "018.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/match_markets/71945428?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 13216,
+    "odds_like_numbers": 78,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "019.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/stats_team_lastx/2687?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 36511,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "020.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/stats_season_topgoals/140782/2687?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 13020,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "021.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/stats_match_form/71945428?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 843,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "022.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/stats_season_topgoals/140782/2704?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 8729,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "023.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/season_livetable/140782?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 21493,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "024.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/stats_season_goals/140782?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 10077,
+    "odds_like_numbers": 20,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "025.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/stats_team_lastx/2704?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 34727,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "026.json",
+    "url": "https://lmt.fn.sportradar.com/common/it/Etc:UTC/gismo/stats_team_versusrecent/2704/2687/100?T=exp=1796064876~acl=/*~data=eyJvIjoiaHR0cHM6Ly93d3cuZXVyb2JldC5pdCIsImEiOiI4MjljMmNlNWM3ZWIxYzJlZDIzNTRkOTVjM2FlMzM4MSIsImFjdCI6Im9yaWdpbmNoZWNrIiwib3NyYyI6Im9yaWdpbiJ9~hmac=8b752d94a5bb610556cd443c665933ace17d924f4ed74bc5dbfa9d99edce31a2",
+    "method": "GET",
+    "status": 200,
+    "bytes": 19070,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": null,
+    "url": "https://edge.adobedc.net/ee/irl1/v1/interact?configId=10ad9fde-b962-4967-9f55-6de7defac550&requestId=3450cacb-b20d-49a2-99dd-6732172a7314",
+    "method": "POST",
+    "status": 200,
+    "bytes": 6314,
+    "odds_like_numbers": 1,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/it/quote/scommesse-calcio/premier-league/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "content-type": "text/plain; charset=UTF-8",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "it-IT"
+    },
+    "post_data": "{\"events\":[{\"xdm\":{\"eventType\":\"decisioning.propositionFetch\",\"web\":{\"webPageDetails\":{\"URL\":\"https://www.eurobet.it/it/quote/scommesse-calcio/premier-league/#!/\",\"name\":\":quote:premier-league\"},\"webReferrer\":{\"URL\":\"\"}},\"device\":{\"screenHeight\":720,\"screenWidth\":1280,\"screenOrientation\":\"landscape\"},\"environment\":{\"type\":\"browser\",\"browserDetails\":{\"viewportWidth\":1265,\"viewportHeight\":720}},\"placeContext\":{\"localTimezoneOffset\":-60,\"localTime\":\"2026-11-29T19:38:53.980+01:00\"},\"timestamp\":\"2026-11-29T18:38:53.980Z\",\"implementationDetails\":{\"name\":\"https://ns.adobe.com/experience/alloy/reactor\",\"version\":\"2.27.0+2.30.1\",\"environment\":\"browser\"},\"identityMap\":{},\"_eurobet\":{\"web\":{\"webPageDetails\":{\"site\":\"web\",\"siteSection2\":\"pagine-seo\",\"countryLanguage\":\"IT-IT\"}},\"login\":{\"loginStatus\":\"not loggedIn\"},\"session\":{\"sessionID\":\"notlogged\"},\"userProfile\":{}},\"marketing\":{\"trackingCode\":\"none\"},\"_experience\":{\"analytics\":{\"customDimensions\":{\"eVars\":{\"eVar45\":\"none\",\"eVar123\":\"https://www.eurobet.it/it/quote/scommesse-calcio/premier-league/#!/\"}}}},\"application\":{\"version\":\"web\"}},\"query\":{\"personalization\":{\"schemas\":[\"https://ns.adobe.com/personalization/default-content-item\",\"https://ns.adobe.com/personalization/html-content-item\",\"https://ns.adobe.com/personalization/json-content-item\",\"https://ns.adobe.com/personalization/redirect-item\",\"https://ns.adobe.com/personalization/ruleset-item\",\"https://ns.adobe.com/personalization/message/in-app\",\"https://ns.adobe.com/personalization/message/content-card\",\"https://ns.adobe.com/personalization/dom-action\"],\"decisionScopes\":[\"__view__\"],\"surfaces\":[\"web://www.eurobet.it/it/quote/scommesse-calcio/premier-league\"]}},\"data\":{\"__adobe\":{\"target\":{\"aff\":\"none\",\"profile.vipstatus\":\"\",\"profile.lastwklogin\":202648,\"profile.lastLogin\":\"-\",\"profile.daysincelastLogin\":\"null\",\"login\":\"\",\"lastlogin\":null,\"solarday\":29,\"timestamp\":1795977533,\"modaletrue\":null,\"vipstatus\":\"\"}}}}],\"meta\":{\"target\":{\"migration\":true},\"state\":{\"domain\":\"eurobet.it\",\"cookiesEnabled\":true,\"entries\":[{\"key\":\"kndctr_45F10C3A53DAEC9F0A490D4D_AdobeOrg_identity\",\"value\":\"CiYyNDM1MjkyNTgwMTcxNjI5MTU4NDAwMDMwMjE4ODQzNjkxNTY4MVITCIXl58SiNBABGAEqBElSTDEwAPABheXnxKI0\"},{\"key\":\"kndctr_45F10C3A53DAEC9F0A490D4D_AdobeOrg_cluster\",\"value\":\"irl1\"},{\"key\":\"mbox\",\"value\":\"session#24352925801716291584000302188436915681-qAzcRV#1795979381\"}]}},\"query\":{\"identity\":{\"fetch\":[\"ECID\"]}}}",
+    "note": "third-party, not kept"
+  },
+  {
+    "file": null,
+    "url": "https://edge.adobedc.net/ee/irl1/v1/interact?configId=10ad9fde-b962-4967-9f55-6de7defac550&requestId=6a55e8fd-704f-4416-9be9-98e130c082ca",
+    "method": "POST",
+    "status": 200,
+    "bytes": 911,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.eurobet.it/it/quote/scommesse-calcio/premier-league/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "content-type": "text/plain; charset=UTF-8",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "it-IT"
+    },
+    "post_data": "{\"events\":[{\"xdm\":{\"eventType\":\"web.webpagedetails.pageViews\",\"_experience\":{\"decisioning\":{\"propositions\":[{\"id\":\"AT:eyJhY3Rpdml0eUlkIjoiMTI0MTgyOCIsImV4cGVyaWVuY2VJZCI6IjAifQ==\",\"scope\":\"__view__\",\"scopeDetails\":{\"decisionProvider\":\"TGT\",\"activity\":{\"id\":\"1241828\"},\"experience\":{\"id\":\"0\"},\"strategies\":[{\"step\":\"entry\",\"trafficType\":\"0\"},{\"step\":\"display\",\"trafficType\":\"0\"}],\"characteristics\":{\"eventToken\":\"TANVNi6jexBbra24tghHunZJRFNRMCdc84hKiEgfaartyf8vZbHfLICMmcVo4KgxAuU472AcVveue2U2JrlQ8g==\"},\"correlationID\":\"1241828:0:0\"}},{\"id\":\"AT:eyJhY3Rpdml0eUlkIjoiMTM1ODUwIiwiZXhwZXJpZW5jZUlkIjoiMCJ9\",\"scope\":\"__view__\",\"scopeDetails\":{\"decisionProvider\":\"TGT\",\"activity\":{\"id\":\"135850\"},\"experience\":{\"id\":\"0\"},\"strategies\":[{\"step\":\"entry\",\"trafficType\":\"0\"},{\"step\":\"display\",\"trafficType\":\"0\"}],\"characteristics\":{\"eventToken\":\"mXv/czTVr+sz96FTmLYXR53BNhkKdJh9FdggP2851yfZ9ODJEg5+xiJvnW45OpL4/aczykolnb4dUCw19kHL+w==\"},\"correlationID\":\"135850:0:0\"}}],\"propositionEventType\":{\"display\":1}},\"analytics\":{\"customDimensions\":{\"eVars\":{\"eVar45\":\"none\",\"eVar123\":\"https://www.eurobet.it/it/quote/scommesse-calcio/premier-league/#!/\"}}}},\"web\":{\"webPageDetails\":{\"URL\":\"https://www.eurobet.it/it/quote/scommesse-calcio/premier-league/#!/\",\"name\":\":quote:premier-league\"},\"webReferrer\":{\"URL\":\"\"}},\"device\":{\"screenHeight\":720,\"screenWidth\":1280,\"screenOrientation\":\"landscape\"},\"environment\":{\"type\":\"browser\",\"browserDetails\":{\"viewportWidth\":1265,\"viewportHeight\":720}},\"placeContext\":{\"localTimezoneOffset\":-60,\"localTime\":\"2026-11-29T19:38:54.102+01:00\"},\"timestamp\":\"2026-11-29T18:38:54.102Z\",\"implementationDetails\":{\"name\":\"https://ns.adobe.com/experience/alloy/reactor\",\"version\":\"2.27.0+2.30.1\",\"environment\":\"browser\"},\"identityMap\":{},\"_eurobet\":{\"web\":{\"webPageDetails\":{\"site\":\"web\",\"siteSection2\":\"pagine-seo\",\"countryLanguage\":\"IT-IT\"}},\"login\":{\"loginStatus\":\"not loggedIn\"},\"session\":{\"sessionID\":\"notlogged\"},\"userProfile\":{}},\"marketing\":{\"trackingCode\":\"none\"},\"application\":{\"version\":\"web\"}}}],\"meta\":{\"target\":{\"migration\":true},\"state\":{\"domain\":\"eurobet.it\",\"cookiesEnabled\":true,\"entries\":[{\"key\":\"kndctr_45F10C3A53DAEC9F0A490D4D_AdobeOrg_identity\",\"value\":\"CiYyNDM1MjkyNTgwMTcxNjI5MTU4NDAwMDMwMjE4ODQzNjkxNTY4MVITCIXl58SiNBABGAEqBElSTDEwAPABheXnxKI0\"},{\"key\":\"kndctr_45F10C3A53DAEC9F0A490D4D_AdobeOrg_cluster\",\"value\":\"irl1\"},{\"key\":\"mbox\",\"value\":\"session#24352925801716291584000302188436915681-qAzcRV#1795979394\"}]}},\"query\":{\"identity\":{\"fetch\":[\"ECID\"]}}}",
+    "note": "third-party, not kept"
+  }
+]

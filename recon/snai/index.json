@@ -1,0 +1,94 @@
+[
+  {
+    "file": null,
+    "url": "https://sdkuaservice.optimove.net/",
+    "method": "GET",
+    "status": 200,
+    "bytes": 399,
+    "odds_like_numbers": 2,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.snai.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "content-type": "application/x-www-form-urlencoded;charset=utf-8",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "it-IT"
+    },
+    "post_data": null,
+    "note": "third-party, not kept"
+  },
+  {
+    "file": null,
+    "url": "https://adobedc.demdex.net/ee/v1/identity/acquire?configId=5b5290f5-edae-41d6-99b6-088e7e61b258&requestId=2d9af846-4d78-4fbf-9ce5-cad9cc92e5cc",
+    "method": "POST",
+    "status": 200,
+    "bytes": 824,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.snai.it/scommesse/quote/calcio/serie-a",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "content-type": "text/plain; charset=UTF-8",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "it-IT"
+    },
+    "post_data": "{\"query\":{\"identity\":{\"fetch\":[\"ECID\",\"CORE\"]}},\"meta\":{\"state\":{\"domain\":\"snai.it\",\"cookiesEnabled\":true}}}",
+    "note": "third-party, not kept"
+  },
+  {
+    "file": null,
+    "url": "https://i4.vivocha.com/a/sisal/api/v3/public/web-campaigns",
+    "method": "GET",
+    "status": 200,
+    "bytes": 199125,
+    "odds_like_numbers": 10,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.snai.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null,
+    "note": "third-party, not kept"
+  },
+  {
+    "file": null,
+    "url": "https://cdn.vivocha.com/a/sisal/w/i4/8.4.0-gaia-outcome.36/api/v3/public/campaigns/69c26cd709056000078ab1dc/74/1775208369741/it/402b9f7beb01e5f5/af4b43913c1f1a83",
+    "method": "GET",
+    "status": 200,
+    "bytes": 692,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.snai.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null,
+    "note": "third-party, not kept"
+  },
+  {
+    "file": null,
+    "url": "https://cdn.vivocha.com/a/sisal/w/i4/8.4.0-gaia-outcome.36/api/v3/public/campaigns/69c26cd709056000078ab1dc/74/1781746818141/it/402b9f7beb01e5f5/b2affcba960bb732",
+    "method": "GET",
+    "status": 200,
+    "bytes": 1974,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.snai.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null,
+    "note": "third-party, not kept"
+  }
+]

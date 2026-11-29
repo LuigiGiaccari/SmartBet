@@ -330,8 +330,17 @@ books) only if the trial looks promising.
       Scraper health, Calculator.
 - [x] **Phase 1 tooling**: `scripts/recon.py` records a bookmaker's JSON
       traffic with a real browser.
-- [ ] **Phase 1**: run recon from an Italian connection for ~5 books + Pinnacle,
-      push `recon/<book>/`.
-- [ ] **Phase 2–3**: real scrapers for the 2 easiest books + reference, written
-      from the recon files (parsers tested on saved responses).
+- [x] **Phase 1** (2026-11-29): recon from the PC for Sisal, Snai, Eurobet,
+      Goldbet, Pinnacle, Betfair. Ratings in `docs/bookmakers/`: Sisal and
+      Goldbet have clean JSON but refuse plain HTTP and headless browsers
+      (Playwright, visible window); Eurobet medium; Snai skip for now;
+      Pinnacle unreachable from Italy → Betfair Exchange is the reference.
+- [x] **Phase 2–3** (2026-11-29): `sisal`, `goldbet` and `betfair` (reference)
+      scrapers; pure parsers tested on saved responses; `fetch()` loads the
+      public page in Chromium and keeps the site's own JSON response
+      (`scrapers/browser.py`). First real run: 17 reference events, all
+      Premier League and near-term Serie A matches linked across 3 books, no
+      team-name fixes needed.
+- [ ] Reference covers only 1X2 (Betfair listing pages): add OU 2.5 / BTTS.
+- [ ] Decide how to run Sisal/Goldbet unattended (they need a visible browser).
 - [ ] Trial: ~2 weeks of observation (success criteria in §12).

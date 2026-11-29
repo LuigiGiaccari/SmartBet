@@ -20,10 +20,19 @@ smartbet scrape                  # fills data/smartbet.db
 smartbet dashboard               # opens http://localhost:8501
 ```
 
-Right now only **demo scrapers** exist (`demo_sharp`, `demo_book_a`,
-`demo_book_b`): synthetic odds for a handful of Serie A / Premier League
-matches, with different team spellings per book, so the whole flow (scrape →
-match → value bets / surebets → dashboard) works without network access.
+Real scrapers (Serie A + Premier League; need `pip install -e ".[browser]"`
+and `playwright install chromium`, and an Italian connection):
+
+| Scraper | Role | Markets | How it fetches |
+|---|---|---|---|
+| `betfair` | reference (Betfair Exchange back prices) | 1X2 | headless browser |
+| `sisal` | Italian book | 1X2, U/O lines, GG/NG | browser window (site refuses headless) |
+| `goldbet` | Italian book | 1X2, U/O lines, GG/NG | browser window (site refuses headless) |
+
+`smartbet scrape betfair sisal goldbet` runs them; a Chromium window opens
+briefly for Sisal and Goldbet. The **demo scrapers** (`demo_sharp`,
+`demo_book_a`, `demo_book_b`) still exist for working without network access.
+Note: `smartbet scrape` with no names runs demo and real scrapers together.
 
 ## Dashboard
 

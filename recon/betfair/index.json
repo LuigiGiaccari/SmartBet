@@ -1,0 +1,471 @@
+[
+  {
+    "file": null,
+    "url": "https://ie1eds.cdnppb.net/resources/eds/bundle/translations/it_0960973f_.json",
+    "method": "GET",
+    "status": 200,
+    "bytes": 85750,
+    "odds_like_numbers": 13,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null,
+    "note": "third-party, not kept"
+  },
+  {
+    "file": "002.json",
+    "url": "https://scan-inbf.betfair.it/www/sports/navigation/facet/v1/search?_ak=nzIFcwyWhrlwYMrh&alt=json",
+    "method": "POST",
+    "status": 200,
+    "bytes": 1282,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json"
+    },
+    "post_data": "{\"filter\":{\"marketBettingTypes\":[\"ASIAN_HANDICAP_SINGLE_LINE\",\"ASIAN_HANDICAP_DOUBLE_LINE\",\"ODDS\",\"LINE\"],\"competitionIds\":[81],\"selectBy\":\"MAXIMUM_TRADED\",\"maxResults\":1,\"attachments\":[\"EVENT\",\"MARKET_LITE\",\"COMPETITION\",\"EVENT_TYPE\"],\"productTypes\":[\"EXCHANGE\"],\"contentGroup\":{\"language\":\"en\",\"regionCode\":\"UK\"}},\"facets\":[{\"type\":\"EXCHANGE\",\"maxValues\":0,\"skipValues\":0,\"applyNextTo\":0}],\"currencyCode\":\"EUR\",\"locale\":\"it\"}"
+  },
+  {
+    "file": "003.json",
+    "url": "https://www.betfair.it/exchange/plus/proxy/ssc/api/v1.0/footer/json",
+    "method": "POST",
+    "status": 200,
+    "bytes": 14030,
+    "odds_like_numbers": 1,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/exchange/plus/it/calcio/serie-a-scommesse-81",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "visitorid": "92e81374-1490-4ed7-a3b5-8f91237fb2b1",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json"
+    },
+    "post_data": "{\"clientConfiguration\":{\"version\":1,\"brand\":\"betfair\",\"product\":\"exchange-eds\",\"channel\":\"desktop\",\"platform\":\"\",\"selectedTab\":\"exchange\"},\"authenticationConfiguration\":{\"loginEndpoint\":\"https://identitysso.betfair.it/api/login\",\"loginRedirectUrl\":\"https://www.betfair.it/exchange/plus/it/calcio/italia-serie-a-scommesse-81\",\"loginRedirectMethod\":\"GET\",\"logoutEndpoint\":\"https://identitysso.betfair.it/api/logout\",\"logoutRedirectUrl\":\"https://www.betfair.it/exchange/plus/it/calcio/italia-serie-a-scommesse-81\",\"logoutRedirectMethod\":\"GET\"},\"dimension\":{\"jurisdiction\":\"ITALY\",\"language\":\"it\",\"region\":\"\",\"productDomain\":\"\"},\"contentConfiguration\":{\"headerType\":\"\",\"footerType\":\"\",\"headerId\":\"\",\"footerId\":\"ssc-footer\",\"showCookiePolicyBanner\":true}}"
+  },
+  {
+    "file": "004.json",
+    "url": "https://www.betfair.it/exchange/plus/proxy/ssc/api/v1.0/header/json",
+    "method": "POST",
+    "status": 200,
+    "bytes": 26014,
+    "odds_like_numbers": 8,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/exchange/plus/it/calcio/serie-a-scommesse-81",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "visitorid": "92e81374-1490-4ed7-a3b5-8f91237fb2b1",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json"
+    },
+    "post_data": "{\"clientConfiguration\":{\"version\":1,\"brand\":\"betfair\",\"product\":\"exchange-eds\",\"channel\":\"desktop\",\"platform\":\"\",\"selectedTab\":\"exchange\"},\"authenticationConfiguration\":{\"loginEndpoint\":\"https://identitysso.betfair.it/api/login\",\"loginRedirectUrl\":\"https://www.betfair.it/exchange/plus/it/calcio/italia-serie-a-scommesse-81\",\"loginRedirectMethod\":\"GET\",\"logoutEndpoint\":\"https://identitysso.betfair.it/api/logout\",\"logoutRedirectUrl\":\"https://www.betfair.it/exchange/plus/it/calcio/italia-serie-a-scommesse-81\",\"logoutRedirectMethod\":\"GET\"},\"dimension\":{\"jurisdiction\":\"ITALY\",\"language\":\"it\",\"region\":\"\",\"productDomain\":\"\"},\"contentConfiguration\":{\"headerType\":\"\",\"footerType\":\"\",\"headerId\":\"ssc-header\",\"footerId\":\"\",\"showCookiePolicyBanner\":true}}"
+  },
+  {
+    "file": "005.json",
+    "url": "https://scan-inbf.betfair.it/www/sports/navigation/facet/v1/search?_ak=nzIFcwyWhrlwYMrh&alt=json",
+    "method": "POST",
+    "status": 200,
+    "bytes": 659,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json"
+    },
+    "post_data": "{\"filter\":{\"marketBettingTypes\":[\"ASIAN_HANDICAP_SINGLE_LINE\",\"ASIAN_HANDICAP_DOUBLE_LINE\",\"ODDS\",\"LINE\"],\"exchangeIds\":[1],\"productTypes\":[\"EXCHANGE\"],\"contentGroup\":{\"language\":\"en\",\"regionCode\":\"UK\"},\"selectBy\":\"RANK\",\"maxResults\":0},\"textQuery\":null,\"facets\":[{\"type\":\"EVENT_TYPE\",\"maxValues\":7,\"skipValues\":0,\"applyNextTo\":0}],\"currencyCode\":\"EUR\",\"locale\":\"it\"}"
+  },
+  {
+    "file": "006.json",
+    "url": "https://scan-inbf.betfair.it/www/sports/navigation/facet/v1/search?_ak=nzIFcwyWhrlwYMrh&alt=json",
+    "method": "POST",
+    "status": 200,
+    "bytes": 546,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json"
+    },
+    "post_data": "{\"filter\":{\"marketBettingTypes\":[\"ASIAN_HANDICAP_SINGLE_LINE\",\"ASIAN_HANDICAP_DOUBLE_LINE\",\"ODDS\",\"LINE\"],\"eventTypeIds\":[1],\"productTypes\":[\"EXCHANGE\"],\"selectBy\":\"RANK\",\"contentGroup\":{\"language\":\"en\",\"regionCode\":\"UK\"},\"maxResults\":0,\"competitionIds\":[81]},\"facets\":[{\"type\":\"EVENT_TYPE\",\"maxValues\":0,\"skipValues\":0,\"applyNextTo\":0,\"next\":{\"type\":\"COMPETITION_REGION\",\"maxValues\":0,\"skipValues\":0,\"applyNextTo\":0,\"next\":{\"type\":\"COMPETITION\",\"maxValues\":0,\"skipValues\":0,\"applyNextTo\":0}}}],\"currencyCode\":\"EUR\",\"locale\":\"it\"}"
+  },
+  {
+    "file": "007.json",
+    "url": "https://apieds.betfair.it/api/eds/navigation-aggregator/v2?_ak=nzIFcwyWhrlwYMrh&competitionId=81&timezone=Europe%2FRome",
+    "method": "GET",
+    "status": 200,
+    "bytes": 2764,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "x-application": "nzIFcwyWhrlwYMrh",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*"
+    },
+    "post_data": null
+  },
+  {
+    "file": "008.json",
+    "url": "https://scan-inbf.betfair.it/www/sports/navigation/facet/v1/search?_ak=nzIFcwyWhrlwYMrh&alt=json",
+    "method": "POST",
+    "status": 200,
+    "bytes": 12251,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json"
+    },
+    "post_data": "{\"filter\":{\"marketBettingTypes\":[\"ASIAN_HANDICAP_SINGLE_LINE\",\"ASIAN_HANDICAP_DOUBLE_LINE\",\"ODDS\"],\"productTypes\":[\"EXCHANGE\"],\"marketTypeCodes\":[\"MATCH_ODDS\"],\"contentGroup\":{\"language\":\"en\",\"regionCode\":\"UK\"},\"turnInPlayEnabled\":true,\"maxResults\":0,\"selectBy\":\"FIRST_TO_START_AZ\",\"competitionIds\":[81]},\"facets\":[{\"type\":\"EVENT_TYPE\",\"skipValues\":0,\"maxValues\":10,\"next\":{\"type\":\"EVENT\",\"skipValues\":0,\"maxValues\":50,\"next\":{\"type\":\"MARKET\",\"maxValues\":1,\"next\":{\"type\":\"COMPETITION\",\"maxValues\":1}}}}],\"currencyCode\":\"EUR\",\"locale\":\"it\"}"
+  },
+  {
+    "file": "009.json",
+    "url": "https://ero.betfair.it/www/sports/exchange/readonly/v1/bymarket?_ak=nzIFcwyWhrlwYMrh&alt=json&currencyCode=EUR&locale=it&marketIds=1.265953572,1.265956397,1.265995506,1.265995559,1.266164236,1.266208441,1.266208312,1.266208549&rollupLimit=10&rollupModel=STAKE&types=MARKET_STATE,MARKET_RATES,MARKET_DESCRIPTION,EVENT,RUNNER_DESCRIPTION,RUNNER_STATE,RUNNER_EXCHANGE_PRICES_BEST,RUNNER_METADATA,MARKET_LICENCE,MARKET_LINE_RANGE_INFO",
+    "method": "GET",
+    "status": 200,
+    "bytes": 33351,
+    "odds_like_numbers": 176,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "010.json",
+    "url": "https://apieds.betfair.it/api/eds/capi-content/v1?_ak=nzIFcwyWhrlwYMrh",
+    "method": "POST",
+    "status": 200,
+    "bytes": 4212,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "post_data": "{\"webforms\":[{\"type\":\"subnav\"},{\"type\":\"quicklinks\"},{\"type\":\"xsellbanner\",\"params\":{\"position\":1,\"page\":\"SOCCER\"}},{\"type\":\"xsellbanner\",\"params\":{\"position\":2,\"page\":\"SOCCER\"}},{\"type\":\"xsellbanner\",\"params\":{\"position\":3,\"page\":\"SOCCER\"}},{\"type\":\"xsellbanner\",\"params\":{\"position\":4,\"page\":\"SOCCER\"}},{\"type\":\"xsellbanner\",\"params\":{\"position\":5,\"page\":\"SOCCER\"}},{\"type\":\"xsellbanner\",\"params\":{\"position\":6,\"page\":\"SOCCER\"}}]}"
+  },
+  {
+    "file": "011.json",
+    "url": "https://ero.betfair.it/www/sports/exchange/readonly/v1/bymarket?_ak=nzIFcwyWhrlwYMrh&alt=json&marketIds=1.265956397,1.265995506,1.265995559,1.266164236,1.266208441,1.266208312,1.266208549&types=MARKET_STATE",
+    "method": "GET",
+    "status": 200,
+    "bytes": 3278,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "012.json",
+    "url": "https://ips.betfair.it/inplayservice/v1/eventTimelines?_ak=nzIFcwyWhrlwYMrh&alt=json&eventIds=36325606&locale=it",
+    "method": "GET",
+    "status": 200,
+    "bytes": 2213,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "013.json",
+    "url": "https://ips.betfair.it/inplayservice/v1/scoresAndBroadcast?_ak=nzIFcwyWhrlwYMrh&alt=json&eventIds=36325606,36326971,36329796,36329800,36352793,36352800,36370730,36352801&locale=it&regionCode=UK",
+    "method": "GET",
+    "status": 200,
+    "bytes": 2591,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "014.json",
+    "url": "https://apieds.betfair.it/api/eds/xsell-placements/v1?placement=exchange_desktop_notabs_prospect",
+    "method": "GET",
+    "status": 200,
+    "bytes": 8918,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "x-application": "nzIFcwyWhrlwYMrh",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*"
+    },
+    "post_data": null
+  },
+  {
+    "file": "015.json",
+    "url": "https://ero.betfair.it/www/sports/exchange/readonly/v1/bymarket?_ak=nzIFcwyWhrlwYMrh&alt=json&marketIds=1.265956397,1.265995506,1.265995559,1.266164236,1.266208441,1.266208312,1.266208549&types=MARKET_STATE",
+    "method": "GET",
+    "status": 200,
+    "bytes": 3276,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": null,
+    "url": "https://ie2eds.cdnppb.net/resources/eds/bundle/translations/it_0960973f_.json",
+    "method": "GET",
+    "status": 200,
+    "bytes": 85750,
+    "odds_like_numbers": 13,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null,
+    "note": "third-party, not kept"
+  },
+  {
+    "file": "017.json",
+    "url": "https://scan-inbf.betfair.it/www/sports/navigation/facet/v1/search?_ak=nzIFcwyWhrlwYMrh&alt=json",
+    "method": "POST",
+    "status": 200,
+    "bytes": 1281,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json"
+    },
+    "post_data": "{\"filter\":{\"marketBettingTypes\":[\"ASIAN_HANDICAP_SINGLE_LINE\",\"ASIAN_HANDICAP_DOUBLE_LINE\",\"ODDS\",\"LINE\"],\"competitionIds\":[10932509],\"selectBy\":\"MAXIMUM_TRADED\",\"maxResults\":1,\"attachments\":[\"EVENT\",\"MARKET_LITE\",\"COMPETITION\",\"EVENT_TYPE\"],\"productTypes\":[\"EXCHANGE\"],\"contentGroup\":{\"language\":\"en\",\"regionCode\":\"UK\"}},\"facets\":[{\"type\":\"EXCHANGE\",\"maxValues\":0,\"skipValues\":0,\"applyNextTo\":0}],\"currencyCode\":\"EUR\",\"locale\":\"it\"}"
+  },
+  {
+    "file": "018.json",
+    "url": "https://www.betfair.it/exchange/plus/proxy/ssc/api/v1.0/header/json",
+    "method": "POST",
+    "status": 200,
+    "bytes": 26050,
+    "odds_like_numbers": 8,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/exchange/plus/it/calcio/premier-league-scommesse-10932509",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "visitorid": "92e81374-1490-4ed7-a3b5-8f91237fb2b1",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json"
+    },
+    "post_data": "{\"clientConfiguration\":{\"version\":1,\"brand\":\"betfair\",\"product\":\"exchange-eds\",\"channel\":\"desktop\",\"platform\":\"\",\"selectedTab\":\"exchange\"},\"authenticationConfiguration\":{\"loginEndpoint\":\"https://identitysso.betfair.it/api/login\",\"loginRedirectUrl\":\"https://www.betfair.it/exchange/plus/it/calcio/inghilterra-premier-league-scommesse-10932509\",\"loginRedirectMethod\":\"GET\",\"logoutEndpoint\":\"https://identitysso.betfair.it/api/logout\",\"logoutRedirectUrl\":\"https://www.betfair.it/exchange/plus/it/calcio/inghilterra-premier-league-scommesse-10932509\",\"logoutRedirectMethod\":\"GET\"},\"dimension\":{\"jurisdiction\":\"ITALY\",\"language\":\"it\",\"region\":\"\",\"productDomain\":\"\"},\"contentConfiguration\":{\"headerType\":\"\",\"footerType\":\"\",\"headerId\":\"ssc-header\",\"footerId\":\"\",\"showCookiePolicyBanner\":true}}"
+  },
+  {
+    "file": "019.json",
+    "url": "https://scan-inbf.betfair.it/www/sports/navigation/facet/v1/search?_ak=nzIFcwyWhrlwYMrh&alt=json",
+    "method": "POST",
+    "status": 200,
+    "bytes": 583,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json"
+    },
+    "post_data": "{\"filter\":{\"marketBettingTypes\":[\"ASIAN_HANDICAP_SINGLE_LINE\",\"ASIAN_HANDICAP_DOUBLE_LINE\",\"ODDS\",\"LINE\"],\"eventTypeIds\":[1],\"productTypes\":[\"EXCHANGE\"],\"selectBy\":\"RANK\",\"contentGroup\":{\"language\":\"en\",\"regionCode\":\"UK\"},\"maxResults\":0,\"competitionIds\":[10932509]},\"facets\":[{\"type\":\"EVENT_TYPE\",\"maxValues\":0,\"skipValues\":0,\"applyNextTo\":0,\"next\":{\"type\":\"COMPETITION_REGION\",\"maxValues\":0,\"skipValues\":0,\"applyNextTo\":0,\"next\":{\"type\":\"COMPETITION\",\"maxValues\":0,\"skipValues\":0,\"applyNextTo\":0}}}],\"currencyCode\":\"EUR\",\"locale\":\"it\"}"
+  },
+  {
+    "file": "020.json",
+    "url": "https://apieds.betfair.it/api/eds/navigation-aggregator/v2?_ak=nzIFcwyWhrlwYMrh&competitionId=10932509&timezone=Europe%2FRome",
+    "method": "GET",
+    "status": 200,
+    "bytes": 2742,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "x-application": "nzIFcwyWhrlwYMrh",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*"
+    },
+    "post_data": null
+  },
+  {
+    "file": "021.json",
+    "url": "https://scan-inbf.betfair.it/www/sports/navigation/facet/v1/search?_ak=nzIFcwyWhrlwYMrh&alt=json",
+    "method": "POST",
+    "status": 200,
+    "bytes": 15461,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "accept-language": "it-IT",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json"
+    },
+    "post_data": "{\"filter\":{\"marketBettingTypes\":[\"ASIAN_HANDICAP_SINGLE_LINE\",\"ASIAN_HANDICAP_DOUBLE_LINE\",\"ODDS\"],\"productTypes\":[\"EXCHANGE\"],\"marketTypeCodes\":[\"MATCH_ODDS\"],\"contentGroup\":{\"language\":\"en\",\"regionCode\":\"UK\"},\"turnInPlayEnabled\":true,\"maxResults\":0,\"selectBy\":\"FIRST_TO_START_AZ\",\"competitionIds\":[10932509]},\"facets\":[{\"type\":\"EVENT_TYPE\",\"skipValues\":0,\"maxValues\":10,\"next\":{\"type\":\"EVENT\",\"skipValues\":0,\"maxValues\":50,\"next\":{\"type\":\"MARKET\",\"maxValues\":1,\"next\":{\"type\":\"COMPETITION\",\"maxValues\":1}}}}],\"currencyCode\":\"EUR\",\"locale\":\"it\"}"
+  },
+  {
+    "file": "022.json",
+    "url": "https://ero.betfair.it/www/sports/exchange/readonly/v1/bymarket?_ak=nzIFcwyWhrlwYMrh&alt=json&currencyCode=EUR&locale=it&marketIds=1.266058048,1.266094780,1.266095142,1.266094971,1.266094992,1.266095121,1.266094843,1.266094950,1.266094822,1.266129910&rollupLimit=10&rollupModel=STAKE&types=MARKET_STATE,MARKET_RATES,MARKET_DESCRIPTION,EVENT,RUNNER_DESCRIPTION,RUNNER_STATE,RUNNER_EXCHANGE_PRICES_BEST,RUNNER_METADATA,MARKET_LICENCE,MARKET_LINE_RANGE_INFO",
+    "method": "GET",
+    "status": 200,
+    "bytes": 42136,
+    "odds_like_numbers": 309,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "023.json",
+    "url": "https://ero.betfair.it/www/sports/exchange/readonly/v1/bymarket?_ak=nzIFcwyWhrlwYMrh&alt=json&marketIds=1.266058048,1.266094780,1.266095142,1.266094971,1.266094992,1.266095121,1.266094843,1.266094950,1.266094822,1.266129910&types=MARKET_STATE",
+    "method": "GET",
+    "status": 200,
+    "bytes": 4644,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "024.json",
+    "url": "https://ips.betfair.it/inplayservice/v1/scoresAndBroadcast?_ak=nzIFcwyWhrlwYMrh&alt=json&eventIds=36352798,36348365,36348364,36348548,36348550,36348363,36348353,36348362,36348480,36348361&locale=it&regionCode=UK",
+    "method": "GET",
+    "status": 200,
+    "bytes": 669,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "file": "025.json",
+    "url": "https://ero.betfair.it/www/sports/exchange/readonly/v1/bymarket?_ak=nzIFcwyWhrlwYMrh&alt=json&marketIds=1.266058048,1.266094780,1.266095142,1.266094971,1.266094992,1.266095121,1.266094843,1.266094950,1.266094822,1.266129910&types=MARKET_STATE",
+    "method": "GET",
+    "status": 200,
+    "bytes": 4645,
+    "odds_like_numbers": 0,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://www.betfair.it/",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"159\", \"Not/A)Brand\";v=\"8\"",
+      "accept-language": "it-IT",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  }
+]

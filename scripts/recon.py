@@ -67,7 +67,9 @@ def odds_score(text: str) -> int:
 
 
 def write_index(out: Path, records: list[dict]) -> None:
-    (out / "index.json").write_text(json.dumps(records, indent=2, ensure_ascii=False))
+    (out / "index.json").write_text(
+        json.dumps(records, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
     ranked = sorted(records, key=lambda r: r["odds_like_numbers"], reverse=True)
     lines = [
         f"# Recon: {out.name}",
@@ -83,7 +85,7 @@ def write_index(out: Path, records: list[dict]) -> None:
             f"| {i} | {r['file'] or '(too big)'} | {r['odds_like_numbers']} | "
             f"{r['bytes'] // 1024} | {r['method']} | `{url}` |"
         )
-    (out / "index.md").write_text("\n".join(lines) + "\n")
+    (out / "index.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -95,6 +97,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--out", default="recon", help="output folder")
     parser.add_argument("--headless", action="store_true", help="no window (for testing)")
     parser.add_argument("--browser-path", help="custom Chromium/Chrome executable")
+    parser.add_argument(
+        "--visit",
+        action="append",
+        default=[],
+        help="page to open automatically after the start URL (repeatable); "
+        "when given, the browser closes after the last page instead of waiting",
+    )
+    parser.add_argument("--dwell", type=int, default=12, help="seconds per --visit page")
     args = parser.parse_args(argv)
 
     try:
@@ -112,6 +122,12 @@ def main(argv: list[str] | None = None) -> int:
     seen: set[tuple[str, str, int]] = set()
 
     def on_response(resp) -> None:  # noqa: ANN001 (playwright type)
+        try:
+            record_response(resp)
+        except Exception as exc:  # never let one response stop the capture
+            print(f"  ! skipped {resp.url[:100]}: {exc}")
+
+    def record_response(resp) -> None:  # noqa: ANN001
         req = resp.request
         if req.resource_type not in ("xhr", "fetch"):
             return
@@ -135,7 +151,9 @@ def main(argv: list[str] | None = None) -> int:
         n = len(records) + 1
         fname = f"{n:03d}.json" if len(body) <= MAX_BODY else None
         if fname:
-            (out / fname).write_text(json.dumps(data, indent=1, ensure_ascii=False))
+            (out / fname).write_text(
+                json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8"
+            )
         records.append(
             {
                 "file": fname,
@@ -148,7 +166,9 @@ def main(argv: list[str] | None = None) -> int:
                 "post_data": req.post_data,
             }
         )
-        print(f"  [{n:3d}] {odds_score(text):5d} odds-like  {req.method} {req.url[:110]}")
+        print(
+            f"  [{n:3d}] {odds_score(text):5d} odds-like  {req.method} {req.url[:110]}", flush=True
+        )
 
     with sync_playwright() as p:
         browser = p.chromium.launch(
@@ -163,7 +183,16 @@ def main(argv: list[str] | None = None) -> int:
             page.goto(url, wait_until="domcontentloaded", timeout=60_000)
         except Exception as exc:
             print(f"Could not open the page: {exc}\n(Are you on an Italian connection?)")
-        deadline = time.monotonic() + args.seconds
+        for visit in args.visit:
+            print(f"Visiting {visit}")
+            try:
+                page.goto(visit, wait_until="domcontentloaded", timeout=60_000)
+                for _ in range(args.dwell):
+                    page.mouse.wheel(0, 800)
+                    page.wait_for_timeout(1000)
+            except Exception as exc:
+                print(f"  failed: {exc}")
+        deadline = time.monotonic() + (0 if args.visit else args.seconds)
         try:
             while time.monotonic() < deadline and not page.is_closed():
                 page.wait_for_timeout(500)

@@ -1,6 +1,6 @@
 """Bookmaker scrapers. Import a module here to register its scrapers."""
 
-from smartbet.scrapers import demo  # noqa: F401  (registers demo scrapers)
+from smartbet.scrapers import betfair, demo, goldbet, sisal  # noqa: F401  (registers scrapers)
 from smartbet.scrapers.base import REGISTRY, RawEventOdds, RawOdds, Scraper, register
 
 
