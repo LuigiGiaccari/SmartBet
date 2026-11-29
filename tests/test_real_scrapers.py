@@ -10,6 +10,7 @@ import pytest
 
 from smartbet.markets import COMPLETE_MARKETS, Market
 from smartbet.scrapers import get_scraper
+from smartbet.scrapers.betfair import ou_line
 from smartbet.scrapers.goldbet import parse_kickoff
 from smartbet.scrapers.sisal import split_teams
 
@@ -17,7 +18,12 @@ FIXTURES = Path(__file__).parent / "fixtures"
 
 
 def load(book: str, *names: str) -> list[dict]:
-    return [json.loads((FIXTURES / book / f"{n}.json").read_text("utf-8")) for n in names]
+    """A fixture file holds one captured view, or a list of views (Betfair)."""
+    views: list[dict] = []
+    for n in names:
+        data = json.loads((FIXTURES / book / f"{n}.json").read_text("utf-8"))
+        views += data if isinstance(data, list) else [data]
+    return views
 
 
 def odds_of(event, market: Market, line: float | None = None) -> dict[str, float]:
@@ -70,11 +76,24 @@ def test_betfair_parse_is_reference():
     assert len(events) >= 15
     ev = find(events, "Como", "Juventus")
     assert ev.kickoff_utc == datetime(2026, 11, 29, 19, 45, tzinfo=UTC)
-    assert odds_of(ev, Market.M1X2) == {"1": 1.99, "X": 3.65, "2": 4.3}
-    # exchange back prices: overround close to zero
+    # 1X2 from the default view, O/U from the dropdown views, merged per event
+    assert odds_of(ev, Market.M1X2) == {"1": 1.96, "X": 3.6, "2": 4.6}
+    assert odds_of(ev, Market.OU, 1.5) == {"UNDER": 4.1, "OVER": 1.3}
+    assert odds_of(ev, Market.OU, 2.5) == {"UNDER": 2.02, "OVER": 1.97}
+    assert odds_of(ev, Market.OU, 3.5) == {"UNDER": 1.41, "OVER": 3.4}
+    # exchange back prices: overround close to zero, every event has every market
     for e in events:
-        total = sum(1 / p for p in odds_of(e, Market.M1X2).values())
-        assert 0.97 < total < 1.08, (e.home, e.away, total)
+        for market, line in [(Market.M1X2, None), *((Market.OU, x) for x in (1.5, 2.5, 3.5))]:
+            prices = odds_of(e, market, line)
+            assert prices, (e.home, e.away, market, line)
+            total = sum(1 / p for p in prices.values())
+            assert 0.97 < total < 1.08, (e.home, e.away, market, line, total)
+
+
+def test_betfair_ou_line():
+    assert ou_line("OVER_UNDER_25") == 2.5
+    assert ou_line("OVER_UNDER_15") == 1.5
+    assert ou_line("MATCH_ODDS") is None
 
 
 @pytest.mark.parametrize(

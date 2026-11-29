@@ -1,16 +1,17 @@
 # Next steps
 
 Phases 1–3 were done on the PC on 2026-11-29 (see PLAN.md §13 and
-`docs/bookmakers/`). Real scrapers: `betfair` (reference), `sisal`, `goldbet`.
+`docs/bookmakers/`). Real scrapers: `betfair` (reference: 1X2, O/U 1.5/2.5/3.5), `sisal`, `goldbet`.
+Visible browser windows for Sisal/Goldbet are fine (user decision).
 
 Open items:
 
-1. **Reference markets**: Betfair listing pages only carry 1X2. Capture the
-   OU 2.5 / BTTS markets (single-match pages, or the "Under/Over" tab) so
-   value bets on those markets have a fair price.
-2. **Unattended runs**: Sisal and Goldbet refuse plain HTTP and headless
-   browsers, so `fetch()` opens a visible Chromium window. Decide with the user
-   whether that is acceptable for scheduled refreshes.
+1. **Sisal blocked**: since the evening of 2026-11-29 sisal.it answers
+   "Access Denied" (Akamai) to the PC, after a day of recon and test scrapes.
+   Check whether it recovers before running `sisal` again; don't try to get
+   around it.
+2. **BTTS reference**: Betfair's market dropdown also has "Goal per entrambe
+   le squadre" (`BOTH_TEAMS_TO_SCORE`); add it like the O/U lines if wanted.
 3. **Demo vs real**: `smartbet scrape` with no names runs demo scrapers too
    (two reference books). Use explicit names, or change the default.
 4. **Third book**: Eurobet (`docs/bookmakers/eurobet.md`) has odds JSON

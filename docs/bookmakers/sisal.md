@@ -31,6 +31,10 @@
 - Snai's site has the same URL layout and loads the same `vivocha.com/a/sisal` widget, so it may share this platform (unverified).
 - In one browser session, navigating to a second competition page doesn't refetch: use a fresh browser context per page.
 
+## Blocking
+
+On 2026-11-29, after a day of recon, debugging and test scrapes (a few dozen page loads), the Akamai CDN started answering **Access Denied** (also to a normal visible browser). Keep refreshes infrequent.
+
 ## Fixtures
 
 Saved in `tests/fixtures/sisal/` (`serie_a.json`, `premier_league.json`, trimmed).

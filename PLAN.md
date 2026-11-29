@@ -341,6 +341,7 @@ books) only if the trial looks promising.
       (`scrapers/browser.py`). First real run: 17 reference events, all
       Premier League and near-term Serie A matches linked across 3 books, no
       team-name fixes needed.
-- [ ] Reference covers only 1X2 (Betfair listing pages): add OU 2.5 / BTTS.
-- [ ] Decide how to run Sisal/Goldbet unattended (they need a visible browser).
+- [x] Reference covers 1X2 and O/U 1.5 / 2.5 / 3.5 (Betfair market dropdown).
+- [x] Visible browser windows for Sisal/Goldbet are acceptable (user, 2026-11-29).
+- [ ] Sisal's CDN blocked the PC on 2026-11-29 after heavy recon; check it recovers.
 - [ ] Trial: ~2 weeks of observation (success criteria in §12).

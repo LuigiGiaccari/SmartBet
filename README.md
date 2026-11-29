@@ -25,7 +25,7 @@ and `playwright install chromium`, and an Italian connection):
 
 | Scraper | Role | Markets | How it fetches |
 |---|---|---|---|
-| `betfair` | reference (Betfair Exchange back prices) | 1X2 | headless browser |
+| `betfair` | reference (Betfair Exchange back prices) | 1X2, U/O 1.5 / 2.5 / 3.5 | headless browser |
 | `sisal` | Italian book | 1X2, U/O lines, GG/NG | browser window (site refuses headless) |
 | `goldbet` | Italian book | 1X2, U/O lines, GG/NG | browser window (site refuses headless) |
 
